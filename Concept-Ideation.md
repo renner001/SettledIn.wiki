@@ -9,4 +9,8 @@
 
 ### How to extend from there?
 * Make more production buildings, e.g. by reserving one building to one pawn -> more rooms of the known kind will be built
-
+* Make highly specialized production buildings, e.g. one per produce to increase the amount of rooms. To reach astatic goals, we could have specific linkables as well causing differently looking rooms
+* NO new needs, as that would increase complexity during early game...
+* New room types may be pleasing to the player, if the appropriate buildings are added, e.g. a museum. -> "cultural buildings"
+** museum
+** 
