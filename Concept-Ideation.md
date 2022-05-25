@@ -13,4 +13,10 @@
 * NO new needs, as that would increase complexity during early game...
 * New room types may be pleasing to the player, if the appropriate buildings are added, e.g. a museum. -> "cultural buildings"
     * museum
-    * 
+    * monuments
+    * Cartographer / starsight
+    * Library
+    * Trading Company
+    * Surveillance Nexus
+    * Communication Tower -> GalaxyFlix
+    * Mining HQ, ... . Special buildings addressing a skill?
