@@ -13,6 +13,7 @@
 * NO new needs, as that would increase complexity during early game...
 * New room types may be pleasing to the player, if the appropriate buildings are added, e.g. a museum. -> "cultural buildings"
     * museum
+    * arts exhibit
     * monuments
     * Cartographer / starsight
     * Library
@@ -20,3 +21,25 @@
     * Surveillance Nexus
     * Communication Tower -> GalaxyFlix
     * Mining HQ, ... . Special buildings addressing a skill?
+    * Shops -> Hospitality mod?
+    * Gastronimie -> Gatronomie mod?
+    * gardens
+    * hygiene; bathroom / public bath / toilets -> dubs mods
+    * psychologist -> psychology mod
+    * throne room representative, e.g. town hall
+    * courthouse
+    * school -> children and learning mod
+    * landing spots -> base game
+    * garage / maintenance room
+    * cinema
+    * electrical / tech cabinets
+    * Massage Clinic / Sauna
+    * Greenhouse
+    * Plant Nursery
+    * Gym Room
+    * Botanical Garden
+    * Bureau of Disaster Resilience -> Bureaus for different purposes
+        * Transportation
+        * Public Health
+        * Urban Planning
+    * ...
