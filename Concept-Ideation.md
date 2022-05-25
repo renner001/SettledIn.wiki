@@ -12,5 +12,5 @@
 * Make highly specialized production buildings, e.g. one per produce to increase the amount of rooms. To reach astatic goals, we could have specific linkables as well causing differently looking rooms
 * NO new needs, as that would increase complexity during early game...
 * New room types may be pleasing to the player, if the appropriate buildings are added, e.g. a museum. -> "cultural buildings"
-** museum
-** 
+ * museum
+ * 
