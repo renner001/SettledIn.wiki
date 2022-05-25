@@ -6,6 +6,7 @@
 * I need new construction buildings, because I reached a new game phase, e.g. fabrication bench
 * I need new rooms to satisfy a colonist or personal astatic need
 * New linkables change the layout of the base
+* refactoring existing rooms? Distances, ...
 
 ### How to extend from there?
 * Make more production buildings, e.g. by reserving one building to one pawn -> more rooms of the known kind will be built
