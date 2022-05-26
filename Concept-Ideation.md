@@ -49,3 +49,8 @@
 * Specialized production buildings with unique linkables -> many possible with little effort creating multiple unique production rooms
 * Decorative buildings that put alone in a room will form a room type that gives a boost, e.g. Museum, ...
 * Reserving a building to a single pawn and alone in a room -> boost / leading to more of the same room type
+
+### New mechanics required for this mod
+* production buildings that use the WorkGiver_DoBills that have to be assigned to a single pawn
+* extension to Room class that allows for a multitude of new room types. And a place to display the achieved rooms of the settlement
+* buildings with a non-rectangular form and non-binary pathing validation?
