@@ -13,3 +13,10 @@ Decision: Yes. The room will only count starting at a certain threshold score, e
 
 ### What buff is possible and senseful?
 Global buffs would be bad. It needs to be limited to the buildings inside the room or the pawns on this map. Exception: Special global buildings, like a "bureau of defense", etc.
+Possible boosts:
+* mood boost on the map (low effort and performance impact)
+* more efficient recipes? should be limited to personalized production buildings, since else a "toggling effect" would make it unusable
+* global bonus
+* per building bonuses? e.g. faster production -> requires a building comp that gets its bonus set during the roomroleworker update?
+
+* settlement score bonus can be global...
