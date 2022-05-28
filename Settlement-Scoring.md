@@ -8,6 +8,8 @@ Con: There is no clear "maximum score" anymore, since it could scale indefinitel
 Con: Building 20 bedrooms will count as well as 2-3 unique rooms.
 
 ### Should the room score count as well?
-There is a scoring system. A workshop with score 300 is way bigger and fleshed out than a score of 30.
+There is a in-built scoring system in Rimworld. A workshop with score 300 is way bigger and fleshed out than a score of 30. 
+Decision: Yes. The room will only count starting at a certain threshold score, e.g. 100 for museums. That way, only rooms with x minimum buildings will count reliably. The best room score will be shown in the settlement tab
 
 ### What buff is possible and senseful?
+Global buffs would be bad. It needs to be limited to the buildings inside the room or the pawns on this map. Exception: Special global buildings, like a "bureau of defense", etc.
