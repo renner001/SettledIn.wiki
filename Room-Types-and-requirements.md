@@ -1,7 +1,7 @@
 The following rooms are planned or implemented.
 
 ### Bathhouse
-Only achievable with Dubs Bad hygiene mod.
+A great place to spend your time in the water. Only achievable with Dubs Bad hygiene mod.
 
 Must 
 * contain pool
@@ -9,6 +9,8 @@ Must
 ### Bathroom
 A place to wash off the worries of the world. Only achievable with Dubs Bad hygiene mod.
 
+Contains
+* sink fixtures, showers, bath tubs
 
 ### Crematorium
 It is great to have a dedicated place to deal with the dead.
@@ -20,8 +22,10 @@ Cannot
 
 
 ### Toilets
-Only achievable with Dubs Bad hygiene mod.
+Relief yourself in more or less style. Only achievable with Dubs Bad hygiene mod.
 
+Contains
+* toilets
 
 
 
