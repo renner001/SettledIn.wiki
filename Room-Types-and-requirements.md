@@ -74,10 +74,11 @@ Contains
 
 
 ### Storage
-To every piece a dedicated place.
+To every piece a dedicated place. Supported by LWM's Deep Storage.
 
 Contains
-* anything that stores items
+* anything that stores items from LWM's Deep Storage
+* shelfs
 
 Shouldn't 
 * contain anything else. 
