@@ -21,6 +21,19 @@ A place to wash off the worries of the world. Only achievable with Dubs Bad hygi
 Contains
 * sink fixtures, showers, bath tubs
 
+
+### Cinema
+The place to enjoy flixs with your fellow colonists.
+
+Must
+* contain a tv
+
+Contains
+* chairs
+
+Shouldn't
+* contain anything else
+
 ### Crematorium
 It is great to have a dedicated place to deal with the dead.
 
