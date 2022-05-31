@@ -22,6 +22,9 @@ Contains
 * sink fixtures, showers, bath tubs
 
 
+### Battery Room
+
+
 ### Cinema
 The place to enjoy flixs with your fellow colonists.
 
@@ -42,6 +45,9 @@ Must
 
 Cannot 
 * contain beds or recreation buildings
+
+
+### Generator
 
 
 ### Kitchen
