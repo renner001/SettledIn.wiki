@@ -64,6 +64,9 @@ Contains
 * diverse mods adding calculation stuff, e.g. ? todo: find the mods adding something like this
 
 
+### Shooting Range
+
+
 ### Storage
 To every piece a dedicated place.
 
@@ -80,4 +83,5 @@ Contains
 * toilets
 
 
+### Training Room
 
