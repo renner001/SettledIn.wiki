@@ -50,6 +50,9 @@ Cannot
 ### Generator
 
 
+### Guests
+Requires Hospitality mod.
+
 ### Kitchen
 A cooks dream. A dedicated place to prepare food.
 
