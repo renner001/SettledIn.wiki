@@ -1,5 +1,14 @@
 The following rooms are planned or implemented.
 
+### Administration 
+Every settlement needs a place for the day to day organizational duties. Supported by the Colony Manager mod.
+
+Must
+* contain the Administration Table
+
+Contains
+* chairs, Colony Manager buildings
+
 ### Bathhouse
 A great place to spend your time in the water. Only achievable with Dubs Bad hygiene mod.
 
@@ -20,6 +29,14 @@ Must
 
 Cannot 
 * contain beds or recreation buildings
+
+
+### Server Room
+Raw Calculation Power for modern settlement needs.
+
+Contains
+* server cabinets
+* diverse mods adding calculation stuff, e.g. ? todo: find the mods adding something like this
 
 
 ### Toilets
