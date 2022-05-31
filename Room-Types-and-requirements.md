@@ -47,6 +47,11 @@ Cannot
 * contain beds or recreation buildings
 
 
+### Gallery
+
+Contains
+* art
+
 ### Generator
 
 
