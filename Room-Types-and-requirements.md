@@ -58,6 +58,10 @@ Contains
 ### Guests
 Requires Hospitality mod.
 
+
+### Greenhouse
+
+
 ### Kitchen
 A cooks dream. A dedicated place to prepare food.
 
