@@ -44,6 +44,18 @@ Cannot
 * contain beds or recreation buildings
 
 
+### Kitchen
+A cooks dream. A dedicated place to prepare food.
+
+Must
+* contain a stove
+
+Should
+* contain cooking expanded buildings
+
+Shouldn't
+* contain tables and chairs
+
 ### Server Room
 Raw Calculation Power for modern settlement needs.
 
