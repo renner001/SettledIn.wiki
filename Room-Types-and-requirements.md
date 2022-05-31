@@ -39,6 +39,15 @@ Contains
 * diverse mods adding calculation stuff, e.g. ? todo: find the mods adding something like this
 
 
+### Storage
+To every piece a dedicated place.
+
+Contains
+* anything that stores items
+
+Shouldn't 
+* contain anything else. 
+
 ### Toilets
 Relief yourself in more or less style. Only achievable with Dubs Bad hygiene mod.
 
