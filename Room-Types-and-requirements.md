@@ -17,6 +17,7 @@ It is great to have a dedicated place to deal with the dead.
 
 Must 
 * contain a crematorium.
+
 Cannot 
 * contain beds or recreation buildings
 
