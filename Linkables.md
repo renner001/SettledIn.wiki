@@ -3,10 +3,10 @@ A major part of the settled-in mod is the introduction of more specialized, larg
 
 ### Smelter
 
-* Material Analyzer
 * Heat Recycler
 * Magnetic Separator
 * Acid bath
+* Hydraulic Press
 
 ### Machining Table
 
@@ -16,6 +16,7 @@ A major part of the settled-in mod is the introduction of more specialized, larg
 * Climate Cabinet to apply heat or cold
 * Spray Cabinet to apply spray paints and adhesives
 * Acid bath
+* Laser Cutter
 
 ### Fabrication Bench
 
@@ -24,6 +25,7 @@ A major part of the settled-in mod is the introduction of more specialized, larg
 * 3D Scanner
 * Simulation Table
 * Personal Factory Space
+* Laser Cutter
 
 ### Drug Cabinet
 
@@ -31,6 +33,14 @@ A major part of the settled-in mod is the introduction of more specialized, larg
 
 ### Prosthesis Work Bench
 
+
+### Tailoring Bench
+
+* Auto Loom
+* Yarn Winder
+* Spray Cabinet
+* Dummy
+* Auto Cutter
 
 ### Kitchen:
 
