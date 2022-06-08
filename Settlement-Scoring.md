@@ -44,3 +44,20 @@ Possible boosts:
 * Raid sizes _-> no, since raids already scale with wealth and this mod should go in conjunction with the entimes mod series that actually tries to get rid of raids_
 * quests? maybe, but how? more quests? 
 * 
+
+## Calculation of Settlement Score
+
+total score is the sum of all room scores
+`
+totalScore = Sum(room_1..room_n)
+`
+each room score consists of
+* the role score of the type of this room
+* wealth / impressiveness -> would improve rooms that have arts, nice flooring, ... . Yes!
+* cleanliness of room? -> ugly rooms are worth less... _-> no, would require constant recalculations_
+`
+roomScore(room) = f(roomRoleScore(role(room)), 
+`
+
+the role scores calculate as
+* sum of the values(building) of all role specific buildings. values are assigned constantly?
