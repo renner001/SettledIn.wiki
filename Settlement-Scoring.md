@@ -23,5 +23,18 @@ Possible boosts:
 
 ## Buffs based on Settlement score
 
-* More traders
+* More traders _-> no. Either more money or more often. Since Hospitality etc. mods and storytellers already influence this stat massively, rather going with more money per trader._
+
 * Traders have more money
+-> update that xml section, maybe change StockGenerator_SingleDef for Silver with a harmony Patch..
+`<TraderKindDef>
+    <defName>Orbital_BulkGoods</defName>
+    <label>bulk goods trader</label>
+    <orbital>true</orbital>
+    <stockGenerators>
+      
+      <!-- Resources -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>2000~4000</countRange>
+      </li>`
