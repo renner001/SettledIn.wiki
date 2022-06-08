@@ -14,7 +14,8 @@
 * More luxury -> more, better bedrooms, etc. -> (less agitated pawns,)  ?
 * More space occupied -> Give tools to reduce the size of the settlement?
 * Slower TPS -> ?
-* More stable colony -> more time to idle away -> crazy stuff that entertains the player?
+* More stable colony -> more time to idle away -> crazy stuff that entertains the player? Mini-Game with benefits?
+*
 
 ### How to extend from there?
 * Make more production buildings, e.g. by reserving one building to one pawn -> more rooms of the known kind will be built
