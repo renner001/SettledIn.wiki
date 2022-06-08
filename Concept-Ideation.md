@@ -8,6 +8,14 @@
 * New linkables change the layout of the base
 * refactoring existing rooms? Distances, ...
 
+### What does a large settlement lead to in game progression we could tap into?
+* More Wealth -> larger raids
+* More stuff that is produced -> larger trade volumes required, which is not today covered by the base game. Mods are currently used for that. replace that? A large settlement should lead to bigger trade caravans
+* More luxury -> more, better bedrooms, etc. -> (less agitated pawns,)  ?
+* More space occupied -> Give tools to reduce the size of the settlement?
+* Slower TPS -> ?
+* More stable colony -> more time to idle away -> crazy stuff that entertains the player?
+
 ### How to extend from there?
 * Make more production buildings, e.g. by reserving one building to one pawn -> more rooms of the known kind will be built
 * Make highly specialized production buildings, e.g. one per produce to increase the amount of rooms. To reach astatic goals, we could have specific linkables as well causing differently looking rooms
