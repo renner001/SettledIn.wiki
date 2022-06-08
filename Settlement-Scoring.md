@@ -27,7 +27,8 @@ Possible boosts:
 
 * Traders have more money
 -> update that xml section, maybe change StockGenerator_SingleDef for Silver with a harmony Patch..
-`<TraderKindDef>
+`
+<TraderKindDef>
     <defName>Orbital_BulkGoods</defName>
     <label>bulk goods trader</label>
     <orbital>true</orbital>
@@ -37,4 +38,9 @@ Possible boosts:
       <li Class="StockGenerator_SingleDef">
         <thingDef>Silver</thingDef>
         <countRange>2000~4000</countRange>
-      </li>`
+      </li>
+`
+* Mood buff _->no, since there is already a ideology trait giving mood buffs for builder ideoligions_
+* Raid sizes _-> no, since raids already scale with wealth and this mod should go in conjunction with the entimes mod series that actually tries to get rid of raids_
+* quests? maybe, but how? more quests? 
+* 
