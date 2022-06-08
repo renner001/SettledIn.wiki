@@ -11,7 +11,7 @@ Con: Building 20 bedrooms will count as well as 2-3 unique rooms.
 There is a in-built scoring system in Rimworld. A workshop with score 300 is way bigger and fleshed out than a score of 30. 
 Decision: Yes. The room will only count starting at a certain threshold score, e.g. 100 for museums. That way, only rooms with x minimum buildings will count reliably. The best room score will be shown in the settlement tab
 
-### What buff is possible and senseful?
+### Room benefits
 Global buffs would be bad. It needs to be limited to the buildings inside the room or the pawns on this map. Exception: Special global buildings, like a "bureau of defense", etc.
 Possible boosts:
 * mood boost on the map (low effort and performance impact)
@@ -20,3 +20,8 @@ Possible boosts:
 * per building bonuses? e.g. faster production -> requires a building comp that gets its bonus set during the roomroleworker update?
 
 * settlement score bonus can be global...
+
+## Buffs based on Settlement score
+
+* More traders
+* Traders have more money
