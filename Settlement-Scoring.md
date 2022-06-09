@@ -49,6 +49,12 @@ Possible boosts:
 
 ## Calculation of Settlement Score
 
+Room_Wealth ranges between
+
+Room_Space ranges between
+
+Room_Imressiveness ranges between
+
 total score is the sum of all room scores
 
 `
