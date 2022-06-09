@@ -50,10 +50,19 @@ Possible boosts:
 ## Calculation of Settlement Score
 
 Room_Wealth ranges between
+0 badshit poor
+2500 average medium sized rooms
+to infinity and beyond...
 
 Room_Space ranges between
+12x12 rooms standard rooms around 78
+5x3 bedroom around 16
+large workshops around 300
 
 Room_Imressiveness ranges between
+48 -> decent
+80 -> somewhat imressive
+102 -> very impressive
 
 total score is the sum of all room scores
 
