@@ -32,11 +32,12 @@ PRO:
 Decision: Yes.
 
 ### Traders have more money
+
 maybe by updating that xml section, maybe change StockGenerator_SingleDef for Silver with a harmony Patch..
 
 `
 
-<TraderKindDef>
+  <TraderKindDef>
     <defName>Orbital_BulkGoods</defName>
     <label>bulk goods trader</label>
     <orbital>true</orbital>
@@ -53,7 +54,9 @@ No. Just increasing the silver will not work for colonies requiring goods. Alter
 
 
 
-### More quests: Yes, since once a colony is fully fledged out, entertaining the player requires activities like questing. 
+### More quests: 
+
+Yes, since once a colony is fully fledged out, entertaining the player requires activities like questing. 
 
 
 ### Not accepted
