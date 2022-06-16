@@ -23,12 +23,19 @@ Possible boosts:
 
 ## Buffs based on Settlement score
 
-* More traders _-> no. Either more money or more often. Since Hospitality etc. mods and storytellers already influence this stat massively, rather going with more money per trader._
+### More traders 
+CON: 
+**Either more money or more often? Buffing both is exponential...
+**Since Hospitality etc. mods and storytellers already influence this stat massively, rather going with more money per trader?
+PRO:
+** requested a lot since own mods just for that exist and are often subsribed in conjunction.
+Decision: Yes.
 
-* Traders have more money
--> update that xml section, maybe change StockGenerator_SingleDef for Silver with a harmony Patch..
+### Traders have more money
+maybe by updating that xml section, maybe change StockGenerator_SingleDef for Silver with a harmony Patch..
 
 `
+
 <TraderKindDef>
     <defName>Orbital_BulkGoods</defName>
     <label>bulk goods trader</label>
@@ -42,10 +49,17 @@ Possible boosts:
       </li>
 `
 
+No. Just increasing the silver will not work for colonies requiring goods. Alternatively we will increase all stocks throught the GetRandom() method patch.
+
+
+
+### More quests: Yes, since once a colony is fully fledged out, entertaining the player requires activities like questing. 
+
+
+### Not accepted
+
 * Mood buff _->no, since there is already a ideology trait giving mood buffs for builder ideoligions_
-* Raid sizes _-> no, since raids already scale with wealth and this mod should go in conjunction with the entimes mod series that actually tries to get rid of raids_
-* quests? maybe, but how? more quests? 
-* 
+* Raid sizes _-> no, since raids already scale with wealth and this mod should go in conjunction with the endtimes mod series that actually tries to get rid of raids_
 
 ## Calculation of Settlement Score
 
