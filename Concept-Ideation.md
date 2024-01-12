@@ -2,6 +2,14 @@
 * Bring a endgame motivation to keep on constructing new room, etc. 
 * Connect it to the end times mod series by bringing in mood effects
 
+### How dshould the mod feel?
+Initial trials with the V1 scoring system showed that a "behind the scenes" mod that does not activly captivate the user is too subtle to be pleasant. Oportunities to give a "high", like when upgradign the settlement to a higher level and ulock new options are missed.
+
+Therefore:
+The mod should take a more captivatign role. Playthroughs that include this mod should actively feel different to other playthroughs.
+* Advancing in settlement levels should be a active decision
+* Unique challenges should come up with advancement that keeps the players attention somewhat focus on the settlement aspect of the game.
+
 ### What do I do during early to mid game that involves building and why?
 * I need new construction buildings, because I reached a new game phase, e.g. fabrication bench
 * I need new rooms to satisfy a colonist or personal astatic need
@@ -13,8 +21,12 @@
 * More stuff that is produced -> larger trade volumes required, which is not today covered by the base game. Mods are currently used for that. replace that? A large settlement should lead to bigger trade caravans
 * More luxury -> more, better bedrooms, etc. -> (less agitated pawns,)  ?
 * More space occupied -> Give tools to reduce the size of the settlement?
+    * Feature Idea: Small Rooms Acceptance -> The more room we have, the smaller they may be before becoming "cramped"
 * Slower TPS -> ?
+    * Mostly comes from too many tasks a pawn can potentially take up / finding the next task to perform.
+    * Feature Idea: Pawn Specialization: Make it, that pawns want to specialize in single activities. Give a flat +12 mood boost and substract 2 for every assigned task?
 * More stable colony -> more time to idle away -> crazy stuff that entertains the player? Mini-Game with benefits?
+    * Feature Idea: Required Recreation schedule -> Pawns require more scheduled non-work time the higher the settlement level is?
 *
 
 ### How to extend from there?
