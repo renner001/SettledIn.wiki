@@ -25,6 +25,8 @@ The mod should take a more captivatign role. Playthroughs that include this mod 
 * Slower TPS -> ?
     * Mostly comes from too many tasks a pawn can potentially take up / finding the next task to perform.
     * Feature Idea: Pawn Specialization: Make it, that pawns want to specialize in single activities. Give a flat +12 mood boost and substract 2 for every assigned task?
+    * Item degredation ticks take some performance
+    * Feature Idea: Management Table to disable item degredation on that map.
 * More stable colony -> more time to idle away -> crazy stuff that entertains the player? Mini-Game with benefits?
     * Feature Idea: Required Recreation schedule -> Pawns require more scheduled non-work time the higher the settlement level is?
 *
