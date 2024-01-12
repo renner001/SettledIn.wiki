@@ -29,7 +29,9 @@ The mod should take a more captivatign role. Playthroughs that include this mod 
     * Feature Idea: Management Table to disable item degredation on that map.
 * More stable colony -> more time to idle away -> crazy stuff that entertains the player? Mini-Game with benefits?
     * Feature Idea: Required Recreation schedule -> Pawns require more scheduled non-work time the higher the settlement level is?
-*
+* More people than different tasks
+    * With many people, they start to be less unique. More people are doing the same tasks
+    * Feature Idea: Map-wide Managers
 
 ### How to extend from there?
 * Make more production buildings, e.g. by reserving one building to one pawn -> more rooms of the known kind will be built
