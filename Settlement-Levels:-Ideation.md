@@ -8,6 +8,7 @@ Mechanics to unlock:
 * Trader Stock Improvement
 * Immigrants
 * Personalized Workbenches
+* Managed Settlements
 
 
 # Level 1: 
