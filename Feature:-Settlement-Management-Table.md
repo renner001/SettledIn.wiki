@@ -1,0 +1,1 @@
+The Settlement Management Table improves the walk-speed of all pawns as long as someone is managing the colony.
