@@ -8,6 +8,8 @@ Mechanics to unlock:
 * Trader Stock Improvement (early)
 * Immigrants (early)
 
+* Room Specialization (?)
+
 * Personalized Workbenches (mid)
 * Colonist Specialization (mid)
 * Lowered Space Requirements (mid) -> once we have many rooms
