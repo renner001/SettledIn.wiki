@@ -19,9 +19,17 @@ The mod should take a more captivatign role. Playthroughs that include this mod 
 ### What does a large settlement lead to in game progression we could tap into?
 * More Wealth -> larger raids
 * More stuff that is produced -> larger trade volumes required, which is not today covered by the base game. Mods are currently used for that. replace that? A large settlement should lead to bigger trade caravans
+* More beautiful rooms contain a lot of stuff, but the player is not incentivised 
+  -> many objects in a room lead to a buff
+  -> problem with that is it leads to temporary buffs like beautiful surroundings. More incentive is a long term buff like "ate in an impressive dining hall"
+  -> small long term buff for every passing through of a certain room type, like "we have so beautiful {museums}" +2?
+  -> 
+* Constant building and rebuilding: 
+ -> "We expanded much in the last quadrum"? Each build tick improves mood for a day
+ -> "We make room for new things"? Each Deconstruct tick improves mood for a day
 * More luxury -> more, better bedrooms, etc. -> (less agitated pawns,)  ?
 * More space occupied -> Give tools to reduce the size of the settlement?
-    * Feature Idea: Small Rooms Acceptance -> The more room we have, the smaller they may be before becoming "cramped"
+    * Feature Idea: Small Rooms Acceptance -> The more room we have, the smaller they may be before becoming "cramped" / real bonus on mood for small rooms
 * Slower TPS -> ?
     * Mostly comes from too many tasks a pawn can potentially take up / finding the next task to perform.
     * Feature Idea: Pawn Specialization: Make it, that pawns want to specialize in single activities. Give a flat +12 mood boost and substract 2 for every assigned task?
