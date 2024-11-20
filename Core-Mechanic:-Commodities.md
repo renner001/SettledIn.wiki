@@ -49,5 +49,6 @@ buy_price = 1.4 * market_value_resources
 sell_price = 0.6 * market_value_commodities * sell_price_multiplier (0.7 weapons to 1.1 art)? ~ 0.3 * market_value_commodities 
 
 (sell_price - buy_price)/commodities per hour= value per hour
-
+Scaling should be in line with other money making strategies, e.g. currently around 160 silver / work hour for crops.
+Assumption: 200 silver per hour work -> 3 commodities per hour means 70 silver per commodity + buy_prices_resources/3.
 
