@@ -4,7 +4,7 @@
 * switch hardcoded 16 in max tasks to something like 2/7th of the total amount of defs (some mods add additional task defs)
 * add the room type generator room
 * think about a "many little things" mood boost for well decorated rooms / maybe a score bonus instead?
-
+* "bedroom unhapiness" hint should include unhappiness about close by neighbour beds
 
 
 2024-01:
