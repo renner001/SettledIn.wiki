@@ -7,4 +7,9 @@ Current Level: x
 Not ready for the next upgrade.
 
 
+## Beautification as a treat
+
+The settlement heart itself becomes more beatiful as the settlement improves.
+Additional decor items can be placed based on achieved score.
+
 
