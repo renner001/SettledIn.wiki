@@ -1,0 +1,1 @@
+CompProperty_AdjustableLinkable allows linkables to have adjustable range at runtime.
