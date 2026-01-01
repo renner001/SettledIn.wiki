@@ -5,7 +5,7 @@
 * add the room type generator room
 * think about a "many little things" mood boost for well decorated rooms / maybe a score bonus instead?
 * "bedroom unhapiness" hint should include unhappiness about close by neighbour beds
-
+* switch from a ideology ritual to a lordjob to do the settlement center upgrades 
 
 2024-01:
 * DONE limit settlement centers to 1 per map
